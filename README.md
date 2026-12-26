@@ -2,7 +2,7 @@
 
 2nd-year B.Tech CSE undergraduate at **IILM University, Greater Noida**, focused on **Software Engineering, Artificial Intelligence, and Generative AI**.
 
-- Currently building **PATHLO** — an AI-assisted personalized learning path & smart quiz web platform (MVP in progress)
+- Currently building **PATHLO** — an AI-assisted personalized learning path & smart quiz web platform
 - Practicing **Data Structures & Algorithms in Java**
 - Currently learning **JavaScript, CSS3, and Python**
 - Open to **Software Engineering & AI/Tech Internships**
